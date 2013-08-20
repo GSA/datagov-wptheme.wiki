@@ -14,7 +14,7 @@
 * Theme simplification (pull request @georgestephanis)
 * Minified version of JQuery UI (pull request @imjared)
 
-**Internal - August 13 **
+**Internal - August 13**
 * Improving CKAN extensions for harvesting and exporting
 
 **Jefferson - August 27**
