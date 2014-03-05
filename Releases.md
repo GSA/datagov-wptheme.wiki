@@ -1,5 +1,3 @@
-# Releases
-
 **Washington - July 16**
 * Rich Stream
 * Basic data community pages
