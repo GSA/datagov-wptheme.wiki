@@ -10,6 +10,7 @@
 * Department of Energy
 * Department of Housing and Urban Development
 * Federal Housing Finance Agency
+* Institute of Museum and Library Services
 * Office of Personnel Management
 * Railroad Retirement Board
 
@@ -21,7 +22,6 @@
 * Department of Labor
 * Department of Transportation
 * Department of Veterans Affairs
-* Institute of Museum and Library Services
 * National Transportation Safety Board
 * Securities and Exchange Commission
 * Small Business Administration
