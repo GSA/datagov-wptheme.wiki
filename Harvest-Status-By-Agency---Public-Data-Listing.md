@@ -1,4 +1,5 @@
 ### Successfully Harvesting in Production
+* Department of Housing and Urban Development
 * Department of State
 * Department of Treasury
 * Agency for International Development (USAID)
@@ -10,7 +11,6 @@
 
 ### Ready for Harvesting in Production - Awaiting Permission
 * Department of Energy
-* Department of Housing and Urban Development
 * Office of Personnel Management
 * Pension Benefit Guaranty Corporation
 * Railroad Retirement Board
