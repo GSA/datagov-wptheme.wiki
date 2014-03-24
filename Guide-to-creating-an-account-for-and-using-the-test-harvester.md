@@ -1,12 +1,14 @@
-* auto-gen TOC:
-{:toc}
+* [How to Create an Account]()
+* [How to Create a Harvest]()
+* [How to Run a Harvest]()
+* [How to View the Results of a Harvest]()
+* [Notes]()
 
-
-# Create an Account
+## Create an Account
 
 There are three stages for setting up access to the test harvester - account creation, account approval, and account promotion.  
 
-## First create an account in the CKAN staging environment
+### First create an account in the CKAN staging environment
 * Go to [http://ckan-fe-data.uat.reisys.com:8080/](http://ckan-fe-data.uat.reisys.com:8080)
 * Click on Login link in footer
 * Goto 'Create new Account' tab.
@@ -14,17 +16,17 @@ There are three stages for setting up access to the test harvester - account cre
 
 After completing this, you will receive an initial confirmation of your account creation.  
 
-## We then have to approve your account.  
+### We then have to approve your account.  
 
 When we do this, you will receive a 2nd email notifying you that your account has been approved.  
 
-## We’re close at this stage but still need you to do one more thing.  
+### We’re close at this stage but still need you to do one more thing.  
 
 Go to [http://ckan-fe-data.uat.reisys.com:8080](http://ckan-fe-data.uat.reisys.com:8080), log in, then send Gray Brooks an email telling him that you’ve logged in, and he will promote you to an admin.  Unfortunately, this last step can’t take place until you log in for the first time.  
 
 You’ll now be able to create, edit, and maintain data.json harvests in an identical environment to data.gov.  
 
-# Creating a harvest 
+## Creating a harvest 
 
 To set up a harvest, you’ll first need to host the data.json file that you intend to test.  Then, take it’s url and go to the [harvest section of this staging environment](http://ckan-fe-data.uat.reisys.com:8080/harvest).  Click ‘Add Harvest Source’ and then:
 * Add the URL of the hosted json file to the first field, labeled URL
@@ -36,7 +38,7 @@ To set up a harvest, you’ll first need to host the data.json file that you int
 
 After you’ve saved the harvest setup, you will need to manually run the initial harvest.  
 
-# Running a Harvest 
+## Running a Harvest 
 
 You can generate a fresh analysis of your hosted data.json file at any time by clicking the re-harvest button on the harvest admin page.  The process usually takes a few minutes but may take 10-15 for larger catalogs.  To do this:
 * Go to the [harvest section of this staging environment](http://ckan-fe-data.uat.reisys.com:8080/harvest) and find the harvest you've set up.  
@@ -57,7 +59,7 @@ You can generate a fresh analysis of your hosted data.json file at any time by c
 ![screenshot 2014-03-24 at 10 18 59 am](https://f.cloud.github.com/assets/633088/2500116/4aa2845a-b35f-11e3-87ca-cb3947241fa1.png)
 * Click on the most recent job in order to see the results.  
 
-# Notes
+## Notes
 
 * If the hosted file you are analyzing is not valid json or has serious schema errors, the harvest might be unable to complete.  If this is the case, the data.json file may need correction before a harvest analysis can be successfully run.  
 * When viewing the details of job reports, note that each entry begins by indicating the identifier and title of the dataset that had errors and how many errors it had. Each discreet error will then be indicated by "####### Error Message #######"  
