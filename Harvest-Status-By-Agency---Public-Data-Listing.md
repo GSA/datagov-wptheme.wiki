@@ -1,4 +1,5 @@
 ### Successfully Harvesting in Production
+* Department of Agriculture
 * Department of Housing and Urban Development
 * Department of State
 * Department of Treasury
@@ -11,7 +12,6 @@
 * Social Security Administration
 
 ### Ready for Harvesting in Production - Awaiting Permission
-* Department of Agriculture
 * Department of Energy
 * Pension Benefit Guaranty Corporation
 * Railroad Retirement Board
