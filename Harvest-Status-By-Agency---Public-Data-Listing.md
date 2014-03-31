@@ -11,6 +11,7 @@
 * Social Security Administration
 
 ### Ready for Harvesting in Production - Awaiting Permission
+* Department of Agriculture
 * Department of Energy
 * Pension Benefit Guaranty Corporation
 * Railroad Retirement Board
@@ -28,7 +29,6 @@
 * Small Business Administration
 
 ### Awaiting Feedback on its Public Data Listing
-* Department of Agriculture
 * Department of Commerce
 * Department of Defense
 * Department of Interior
