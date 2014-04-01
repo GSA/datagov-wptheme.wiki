@@ -15,6 +15,7 @@
 * Department of Energy
 * Pension Benefit Guaranty Corporation
 * Railroad Retirement Board
+* Small Business Administration
 
 ### Is Processing Feedback on its Public Data Listing
 * Department of Education
@@ -26,7 +27,6 @@
 * Department of Veterans Affairs
 * National Transportation Safety Board
 * Securities and Exchange Commission
-* Small Business Administration
 
 ### Awaiting Feedback on its Public Data Listing
 * Department of Commerce
