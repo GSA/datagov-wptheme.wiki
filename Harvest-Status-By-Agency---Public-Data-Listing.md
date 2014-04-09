@@ -13,6 +13,7 @@
 
 ### Ready for Harvesting in Production - Awaiting Permission
 * Department of Energy
+* Department of Justice
 * Pension Benefit Guaranty Corporation
 * Railroad Retirement Board
 * Small Business Administration
@@ -21,7 +22,6 @@
 * Department of Education
 * Department of Health and Human Services
 * Department of Homeland Security
-* Department of Justice
 * Department of Labor
 * Department of Transportation
 * Department of Veterans Affairs
