@@ -1,5 +1,6 @@
 ### Successfully Harvesting in Production
 * Department of Agriculture
+* Department of Education
 * Department of Energy
 * Department of Health and Human Services
 * Department of Housing and Urban Development
@@ -20,7 +21,6 @@
 * Small Business Administration
 
 ### Is Processing Feedback on its Public Data Listing
-* Department of Education
 * Department of Homeland Security
 * Department of Labor
 * Department of Transportation
