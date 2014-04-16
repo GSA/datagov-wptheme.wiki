@@ -19,12 +19,12 @@
 * Pension Benefit Guaranty Corporation
 * Railroad Retirement Board
 * Small Business Administration
+* Department of Veterans Affairs
 
 ### Is Processing Feedback on its Public Data Listing
 * Department of Homeland Security
 * Department of Labor
 * Department of Transportation
-* Department of Veterans Affairs
 * National Transportation Safety Board
 * Securities and Exchange Commission
 
