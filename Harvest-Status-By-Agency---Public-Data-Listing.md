@@ -5,6 +5,7 @@
 * Department of Health and Human Services
 * Department of Housing and Urban Development
 * Department of Justice
+* Department of Labor
 * Department of State
 * Department of Treasury
 * Agency for International Development (USAID)
@@ -23,7 +24,6 @@
 
 ### Is Processing Feedback on its Public Data Listing
 * Department of Homeland Security
-* Department of Labor
 * Department of Transportation
 * National Transportation Safety Board
 * Securities and Exchange Commission
