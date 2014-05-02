@@ -13,6 +13,7 @@
 * Consumer Financial Protection Bureau
 * Environmental Protection Agency
 * Federal Housing Finance Agency
+* General Services Administration
 * Institute of Museum and Library Services
 * Office of Personnel Management
 * Railroad Retirement Board
@@ -34,7 +35,6 @@
 * Department of Commerce
 * Department of Defense
 * Department of Interior
-* General Services Administration
 * Millenium Challenge Corporation
 * National Aeronautics and Space Administration
 * National Archives and Records Administration
