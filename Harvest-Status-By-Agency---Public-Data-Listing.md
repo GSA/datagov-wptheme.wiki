@@ -21,6 +21,7 @@
 
 ### Ready for Harvesting in Production - Awaiting Permission
 * Pension Benefit Guaranty Corporation
+* Department of Defense
 * Dept. of Transportation
 * Small Business Administration
 
@@ -33,7 +34,6 @@
 
 ### Awaiting Feedback on its Public Data Listing
 * Department of Commerce
-* Department of Defense
 * Department of Interior
 * Millenium Challenge Corporation
 * National Aeronautics and Space Administration
