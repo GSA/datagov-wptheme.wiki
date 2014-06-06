@@ -23,12 +23,12 @@
 * Pension Benefit Guaranty Corporation
 * Department of Defense
 * Dept. of Transportation
+* National Aeronautics and Space Administration
 * Small Business Administration
 
 
 ### Is Processing Feedback on its Public Data Listing
 * Department of Homeland Security
-* Department of Transportation
 * National Transportation Safety Board
 * Securities and Exchange Commission
 
@@ -36,7 +36,6 @@
 * Department of Commerce
 * Department of Interior
 * Millenium Challenge Corporation
-* National Aeronautics and Space Administration
 * National Archives and Records Administration
 * Networking and Information Technology Research and Development Program
 * Nuclear Regulatory Commission
