@@ -1,5 +1,6 @@
 ### Successfully Harvesting in Production
 * Department of Agriculture
+* Department of Defense
 * Department of Education*
 * Department of Energy
 * Department of Health and Human Services
@@ -15,15 +16,15 @@
 * Federal Housing Finance Agency
 * General Services Administration
 * Institute of Museum and Library Services
+* National Aeronautics and Space Administration
+* National Science Foundation
 * Office of Personnel Management
 * Railroad Retirement Board
 * Social Security Administration
 
 ### Ready for Harvesting in Production - Awaiting Permission
 * Pension Benefit Guaranty Corporation
-* Department of Defense
 * Dept. of Transportation
-* National Aeronautics and Space Administration
 * Small Business Administration
 
 
@@ -39,5 +40,4 @@
 * National Archives and Records Administration
 * Networking and Information Technology Research and Development Program
 * Nuclear Regulatory Commission
-* National Science Foundation
 
