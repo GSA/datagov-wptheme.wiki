@@ -9,8 +9,7 @@
 There are three stages for setting up access to the test harvester - account creation, account approval, and account promotion.  
 
 ### First create an account in the CKAN staging environment
-* Go to [http://ckan-fe-data.uat.reisys.com:8080/](http://ckan-fe-data.uat.reisys.com:8080)
-* Click on Login link in footer
+* Go to [http://ckan-fe-data.uat.reisys.com/user/login](http://ckan-fe-data.uat.reisys.com/user/login)
 * Goto 'Create new Account' tab.
 * Change Type dropdown to 'Publisher'. Fill out the form.
 
