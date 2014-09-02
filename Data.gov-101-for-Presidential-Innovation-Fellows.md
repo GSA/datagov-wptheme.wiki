@@ -29,7 +29,7 @@
 
 ## Data Innovation
 
-#### All Agencies
+#### _All Agencies_
 * **Challenge**: Identify the pros and cons of your current agencies open data workflow
 * **Challenge**: Improve the metadata for a listing and suggest your improvements to the data Owner
 
