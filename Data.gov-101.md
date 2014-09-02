@@ -1,4 +1,4 @@
-![](http://www.whitehouse.gov/sites/default/files/image/pif_2/pif-logo-300px.jpg)  ![](https://github.com/GSA/data.gov/blob/master/roots-nextdatagov/assets/img/logo.png)
+![](https://github.com/GSA/data.gov/blob/master/roots-nextdatagov/assets/img/logo.png)
 ## GitHub 101
 * [Intro to GitHub for Discussion](https://github.com/18F/foia/issues/17). This covers: _Signing up for GitHub_, _Watching a GitHub Project_, _Starting a Discussion Thread (aka Issue)_, and _Commenting on a Discussion Thread via the Web or Your Email_.
 * [Intro to GitHub for Developers -- the Hello World Project](https://guides.github.com/activities/hello-world/). This covers: _Creating a Repository_, _Opening an Issue_, _Creating a Branch_, _Making a Commit_, _Opening a Pull Request_, and _Merging a Pull Request_.
@@ -27,10 +27,11 @@
 * Public Contact Form 
 * Wiki Guides
 
-## Data Innovation
+![](http://www.whitehouse.gov/sites/default/files/image/pif_2/pif-logo-300px.jpg)
+## Data Innovation Presidential Innovation Fellows
 
 #### _All Agencies_
-* **Challenge**: Identify the pros and cons of your current agencies open data workflow
+* **Challenge**: Identify the pros and cons of your agency's open data workflow
 * **Challenge**: Improve the metadata for a listing and suggest your improvements to the data Owner
 
 #### The Census Bureau
