@@ -1,3 +1,5 @@
+Data.gov is the home of the U.S. Government’s open data. Here, you will find data, tools, and resources to conduct research, develop web and mobile applications, design data visualizations, and more.
+
 ## GitHub 101
 ## Project Open Data
 ## Data.gov
