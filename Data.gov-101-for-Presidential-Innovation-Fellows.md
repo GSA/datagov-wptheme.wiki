@@ -21,16 +21,18 @@
 ## Data.gov  
 * Impacts  
 * [Issues](https://github.com/GSA/data.gov/issues)
- * Challenge: Constructively comment on an open Issue
- * Challenge: See a Data.gov bug or have an idea for a feature: open a new Issue -- be sure to see if a similar Issue is already open before weighing in!  
+ * **Challenge**: Constructively comment on an open Issue
+ * **Challenge**: See a Data.gov bug or have an idea for a feature: open a new Issue -- be sure to see if a similar Issue is already open before weighing in!  
 * Milestones
 * Public Contact Form 
 * Wiki Guides
 
 ## Data Innovation
+
 #### All Agencies
-* Challenge: Identify the pros and cons of your current agencies open data workflow
-* Challenge: Improve the metadata for a listing and suggest your improvements to the data Owner
+* **Challenge**: Identify the pros and cons of your current agencies open data workflow
+* **Challenge**: Improve the metadata for a listing and suggest your improvements to the data Owner
+
 #### The Census Bureau
 #### The National Aeronautic and Space Administration
 #### The U.S. Department of the Interior
