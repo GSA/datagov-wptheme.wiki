@@ -1,5 +1,3 @@
-_Data.gov is the home of the U.S. Government’s open data. Here, you will find data, tools, and resources to conduct research, develop web and mobile applications, design data visualizations, and more._
-
 ![](http://www.whitehouse.gov/sites/default/files/image/pif_2/pif-logo-300px.jpg)  ![](https://github.com/GSA/data.gov/blob/master/roots-nextdatagov/assets/img/logo.png)
 ## GitHub 101
 * [Intro to GitHub for Discussion](https://github.com/18F/foia/issues/17). This covers: _Signing up for GitHub_, _Watching a GitHub Project_, _Starting a Discussion Thread (aka Issue)_, and _Commenting on a Discussion Thread via the Web or Your Email_.
