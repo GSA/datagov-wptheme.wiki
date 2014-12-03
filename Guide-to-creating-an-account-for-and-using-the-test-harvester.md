@@ -21,13 +21,13 @@ When we do this, you will receive a 2nd email notifying you that your account ha
 
 ### We’re close at this stage but still need you to do one more thing.  
 
-Go to [http://ckan-fe-data.uat.reisys.com:8080](http://ckan-fe-data.uat.reisys.com:8080), log in, then send Gray Brooks an email telling him that you’ve logged in, and he will promote you to an admin.  Unfortunately, this last step can’t take place until you log in for the first time.  
+Go to [http://ckan-fe-data.uat.reisys.com](http://ckan-fe-data.uat.reisys.com), log in, then send Gray Brooks an email telling him that you’ve logged in, and he will promote you to an admin.  Unfortunately, this last step can’t take place until you log in for the first time.  
 
 You’ll now be able to create, edit, and maintain data.json harvests in an identical environment to data.gov.  
 
 ## Create a harvest 
 
-To set up a harvest, you’ll first need to host the data.json file that you intend to test.  Then, take it’s url and go to the [harvest section of this staging environment](http://ckan-fe-data.uat.reisys.com:8080/harvest).  Click ‘Add Harvest Source’ and then:
+To set up a harvest, you’ll first need to host the data.json file that you intend to test.  Then, take it’s url and go to the [harvest section of this staging environment](http://ckan-fe-data.uat.reisys.com/harvest).  Click ‘Add Harvest Source’ and then:
 * Add the URL of the hosted json file to the first field, labeled URL
 * Add a name for this harvest test  
 * Ensure that the data.json style of harvest is selected  
@@ -40,7 +40,7 @@ After you’ve saved the harvest setup, you will need to manually run the initia
 ## Run a Harvest 
 
 You can generate a fresh analysis of your hosted data.json file at any time by clicking the re-harvest button on the harvest admin page.  The process usually takes a few minutes but may take 10-15 for larger catalogs.  To do this:
-* Go to the [harvest section of this staging environment](http://ckan-fe-data.uat.reisys.com:8080/harvest) and find the harvest you've set up.  
+* Go to the [harvest section of this staging environment](http://ckan-fe-data.uat.reisys.com/harvest) and find the harvest you've set up.  
 * After clicking on it, you should see an 'Admin' button in the top right.  
 
 ![Admin button](https://f.cloud.github.com/assets/633088/2500049/9b2a61aa-b35e-11e3-83bb-82617e4b621d.png)
