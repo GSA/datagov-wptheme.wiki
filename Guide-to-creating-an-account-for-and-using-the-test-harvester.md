@@ -51,7 +51,7 @@ You can generate a fresh analysis of your hosted data.json file at any time by c
 
 ## View the Results of a Test Harvest
 
-* Go to the [harvest section of this staging environment](http://ckan-fe-data.uat.reisys.com:8080/harvest) and find the harvest you've set up.  
+* Go to the [harvest section of this staging environment](http://ckan-fe-data.uat.reisys.com/harvest) and find the harvest you've set up.  
 * After clicking on it, you should see an 'Admin' button in the top right.  
 ![Admin button](https://f.cloud.github.com/assets/633088/2500049/9b2a61aa-b35e-11e3-83bb-82617e4b621d.png)
 * Select the Jobs Tab
