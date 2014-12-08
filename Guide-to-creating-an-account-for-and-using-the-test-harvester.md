@@ -21,7 +21,7 @@ When we do this, you will receive a 2nd email notifying you that your account ha
 
 ### We’re close at this stage but still need you to do one more thing.  
 
-Go to [http://ckan-fe-data.uat.reisys.com](http://ckan-fe-data.uat.reisys.com), log in, then send Gray Brooks an email telling him that you’ve logged in, and he will promote you to an admin.  Unfortunately, this last step can’t take place until you log in for the first time.  
+Go to [http://ckan-fe-data.uat.reisys.com](http://ckan-fe-data.uat.reisys.com), log in, then send Phil Ashlock an email telling him that you’ve logged in, and he will promote you to an admin.  Unfortunately, this last step can’t take place until you log in for the first time.  
 
 You’ll now be able to create, edit, and maintain data.json harvests in an identical environment to data.gov.  
 
