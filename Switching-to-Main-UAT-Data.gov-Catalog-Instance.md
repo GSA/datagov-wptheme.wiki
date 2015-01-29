@@ -1,7 +1,7 @@
-[Why are you redirected here]
-[Why Second UAT Catalog Instance is being shutdown]
-[Account Setup and Permissions on main UAT]
-[Will my existing data from second UAT be migrated ]
+* [Why are you redirected here]
+* [Why Second UAT Catalog Instance is being shutdown]
+* [Account Setup and Permissions on main UAT]
+* [Will my existing data from second UAT be migrated ]
 
 ## Why are you redirected here
 
