@@ -1,4 +1,4 @@
-* [Why are you redirected here] (https://github.com/GSA/data.gov/wiki/Guide-to-creating-an-account-for-and-using-the-test-harvester#create-an-account)
+* [Why are you redirected here] (https://github.com/GSA/data.gov/wiki/why-are-you-redirected-here)
 * [Why Second UAT Catalog Instance is being shutdown]
 * [Account Setup and Permissions on main UAT]
 * [Will my existing data from second UAT be migrated ]
