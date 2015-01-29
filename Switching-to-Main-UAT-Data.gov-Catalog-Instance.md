@@ -9,4 +9,4 @@ Data.gov had been supporting two UAT CKAN Catalog instances for over an year now
 
 ## Account Setup
 
-Since both the UAT instance use the same credential system, your existing username and password to login should work fine on this main instance http://uat-catalog-fe-data.reisys.com/ 
+Since both the UAT instance use the same credential system, your existing username and password should work fine on this main UAT instance http://uat-catalog-fe-data.reisys.com/,  however once you are logged in you would need to contact data.gov.support <data.gov.support@reisystems.com> to get Editor or Admin permissions on the corresponding organization where you would like to create harvest sources and test the data.
