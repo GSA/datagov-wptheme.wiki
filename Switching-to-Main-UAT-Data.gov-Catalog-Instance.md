@@ -7,6 +7,6 @@ Data.gov REI team is no longer maintaining the second UAT CKAN catalog at https:
 
 Data.gov had been supporting two UAT CKAN Catalog instances for over an year now, the second UAT instance https://ckan-fe-data-uat.reisys.com/ was introduced over an year ago mainly for Data.json harvesting purposes, now that the data.json harvesting is in stable state we have decided consolidate them into one, which is the main UAT instance we have had since begining @ http://uat-catalog-fe-data.reisys.com/
 
-## Account Setup
+## Account Setup and Permissions
 
 Since both the UAT instance use the same credential system, your existing username and password should work fine on this main UAT instance http://uat-catalog-fe-data.reisys.com/,  however once you are logged in you would need to contact data.gov.support <data.gov.support@reisystems.com> to get Editor or Admin permissions on the corresponding organization where you would like to create harvest sources and test the data.
