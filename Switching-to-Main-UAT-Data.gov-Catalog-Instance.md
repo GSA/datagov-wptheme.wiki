@@ -1,6 +1,6 @@
 ## Why are you redirected here
 
-Data.gov REI team is no longer maintaining the second UAT CKAN catalog at https://ckan-fe-data-uat.reisys.com/, we request you to switch to this main UAT instance http://uat-catalog-fe-data.reisys.com/ for your testing purposes. 
+Data.gov REI team is no longer maintaining the second UAT CKAN catalog at https://ckan-fe-data-uat.reisys.com/, we request you to switch to this main UAT instance http://uat-catalog-fe-data.reisys.com/ for your testing purposes.  See the below account setup and permissions section to get access to the right organization in the main UAT instance if you don't have it already.
 
 ## Why Second UAT Catalog Instance is being shutdown
 
