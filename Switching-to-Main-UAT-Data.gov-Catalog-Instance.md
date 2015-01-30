@@ -1,7 +1,7 @@
 * [Why are you redirected here] (https://github.com/GSA/data.gov/wiki/Switching-to-Main-UAT-Data.gov-Catalog-Instance#why-are-you-redirected-here) 
 * [Why Second UAT Catalog Instance is being shutdown] (https://github.com/GSA/data.gov/wiki/Switching-to-Main-UAT-Data.gov-Catalog-Instance#why-second-uat-catalog-instance-is-being-shutdown)
 * [Account Setup and Permissions on main UAT] (https://github.com/GSA/data.gov/wiki/Switching-to-Main-UAT-Data.gov-Catalog-Instance#account-setup-and-permissions-on-main-uat)
-* [Creating a new user on main UAT] 
+* [Creating a new user on main UAT] https://github.com/GSA/data.gov/wiki/Switching-to-Main-UAT-Data.gov-Catalog-Instance#creating-a-new-user-on-main-uat
 * [Will my existing data from second UAT be migrated? ] (https://github.com/GSA/data.gov/wiki/Switching-to-Main-UAT-Data.gov-Catalog-Instance#will-my-existing-data-from-second-uat-be-migrated-)
 
 ## Why are you redirected here
