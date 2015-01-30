@@ -1,7 +1,7 @@
 * [Why are you redirected here] (https://github.com/GSA/data.gov/wiki/Switching-to-Main-UAT-Data.gov-Catalog-Instance#why-are-you-redirected-here) 
 * [Why Second UAT Catalog Instance is being shutdown] (https://github.com/GSA/data.gov/wiki/Switching-to-Main-UAT-Data.gov-Catalog-Instance#why-second-uat-catalog-instance-is-being-shutdown)
 * [Account Setup and Permissions on main UAT] (https://github.com/GSA/data.gov/wiki/Switching-to-Main-UAT-Data.gov-Catalog-Instance#account-setup-and-permissions-on-main-uat)
-* [Will my existing data from second UAT be migrated ] (https://github.com/GSA/data.gov/wiki/Switching-to-Main-UAT-Data.gov-Catalog-Instance#will-my-existing-data-from-second-uat-be-migrated)
+* [Will my existing data from second UAT be migrated? ] (https://github.com/GSA/data.gov/wiki/Switching-to-Main-UAT-Data.gov-Catalog-Instance#will-my-existing-data-from-second-uat-be-migrated)
 
 ## Why are you redirected here
 
@@ -15,6 +15,6 @@ Data.gov had been supporting two UAT CKAN Catalog instances for over an year now
 
 Since both the UAT instance use the same credential system, your existing username and password should work fine on this main UAT instance http://uat-catalog-fe-data.reisys.com/,  however once you are logged in you would need to contact data.gov.support <data.gov.support@reisystems.com> to get Editor or Admin permissions on the corresponding organization where you would like to create harvest sources and test the data.
 
-## Will my existing data from second UAT be migrated 
+## Will my existing data from second UAT be migrated ?
 
 As both UAT sites are desired for testing the functionality before moving the data to live data.gov site, we will not be migrating any existing data from https://ckan-fe-data-uat.reisys.com/ to http://uat-catalog-fe-data.reisys.com/
