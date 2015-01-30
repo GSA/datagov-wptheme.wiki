@@ -15,11 +15,12 @@ Data.gov had been supporting two UAT CKAN Catalog instances for over an year now
 
 Since both the UAT instances use the same credential system, your existing username and password should work fine on this main UAT instance http://uat-catalog-fe-data.reisys.com/,  however once you are logged in you would need to contact data.gov.support <data.gov.support@reisystems.com> to get Editor or Admin permissions on the corresponding organization where you would like to create harvest sources and test the data.
 
-## Creating a new use on main  UAT
+## Creating a new user on main  UAT
 
 If you don't have any existing account on UAT and would like to get publisher permission to test data.json or geospatial data harvesting, follow  the below steps to get access.
 * 1. Register as a Publisher at https://uat-idm-datagov.reisys.com/user/register , account  will go for pending  approval
-* 2. Once you receive an approval email, set your password on the account following the link in the email
+* 2. Once you receive an approval email, set your password on the account following the link in the email.  
+Note: If you dont receive an approval email in 24 hrs, please contact  us at the below email address.
 * 3. Login to http://uat-catalog-fe-data.reisys.com/user/login and send an email to data.gov.support <data.gov.support@reisystems.com>  to get right access (Editor or Admin) to your organization.
 
 ## Will my existing data from second UAT be migrated ?
