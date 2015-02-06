@@ -9,7 +9,7 @@ Whether you’re a software developer or not, learning the basics to GitHub are 
 
 ##GitHub for Discussion
 * [Intro to GitHub for Discussion](https://github.com/18F/foia/issues/17). This covers: _Signing up for GitHub_, _Watching a GitHub Project_, _Starting a Discussion Thread (aka Issue)_, and _Commenting on a Discussion Thread via the Web or Your Email_.
- * [Writing on GitHub -- GitHub Markdown Basics](https://help.github.com/articles/github-flavored-markdown) - GitHub uses "GitHub Flavored Markdown," across the site--in issues, comments, and pull requests. 
+* [Writing on GitHub -- GitHub Markdown Basics](https://help.github.com/articles/github-flavored-markdown) - GitHub uses "GitHub Flavored Markdown," across the site--in issues, comments, and pull requests. 
 * [Dillinger.io -- Type Markdown on the left, see HMTL on the right](http://dillinger.io/)
 * [GitHub Emoji Cheatsheet](http://www.emoji-cheat-sheet.com/)
 
