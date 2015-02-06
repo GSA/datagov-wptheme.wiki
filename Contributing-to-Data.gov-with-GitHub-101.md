@@ -8,7 +8,8 @@ Whether you’re a software developer or not, learning the basics to GitHub are 
 * [Intro to GitHub for Developers -- the Hello World Project](https://guides.github.com/activities/hello-world/). This covers: _Creating a Repository_, _Opening an Issue_, _Creating a Branch_, _Making a Commit_, _Opening a Pull Request_, and _Merging a Pull Request_.
 * Quick Links:
  * [GitHub -- sign up here](http://github.com).
- * [Government Projects on GitHub](https://government.github.com/).
+ * [Govcode.org](https://www.govcode.org/)
+ * [Government on GitHub](https://government.github.com/).
 * Resources:
  * [GitHub Glossary](https://help.github.com/articles/github-glossary) - Git and GitHub specific terms defined.
  * [Git-It](http://jlord.github.io/git-it/) - A terminal based app for learning Git and GitHub.
