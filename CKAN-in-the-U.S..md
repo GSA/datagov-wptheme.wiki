@@ -3,6 +3,9 @@
 ## CFPB
 * https://github.com/cfpb/ckan
 
+## DOE
+* where is source code for: https://edx.netl.doe.gov/
+
 ## DOI  
 
 * https://github.com/usinterior/ckanext-geodatagov/tree/doi_dev
