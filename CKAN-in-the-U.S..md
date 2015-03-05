@@ -99,4 +99,3 @@ extra misc files like location database and wms viewer war file
 * [Exentions.CKAN.org](http://extensions.ckan.org/)
 * [OKF CKAN Wiki](https://github.com/ckan/ckan/wiki/_pages)
  * [CKAN Extensions](https://github.com/ckan/ckan/wiki/List-of-extensions)
-*
