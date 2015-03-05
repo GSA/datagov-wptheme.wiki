@@ -84,7 +84,15 @@ newest version at https://github.com/18F/ckanext-spatial - need to finish patche
 * https://github.com/mwengren/ckanext-geodatagov-extras version=master
 extra misc files like location database and wms viewer war file
 
-#Other Resources
+# US Local Government
+* [Colorado](http://data.opencolorado.org/) *Community-run*
+* [Lexington, KY](http://data.lexingtonky.gov/)
+* [Santa Cruz, CA](http://data.cityofsantacruz.com/)
+* [Houston, TX](http://data.codeforhouston.com/) *Community-run*
+* [Philadelphia, PA](https://www.opendataphilly.org/) *Community-run*
+* [Washington, D.C.](http://www.opendatadc.org/) *Community-run*
+
+# Other Resources
 
 * [Exentions.CKAN.org](http://extensions.ckan.org/)
 * [OKF CKAN Wiki](https://github.com/ckan/ckan/wiki/_pages)
