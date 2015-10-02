@@ -1,12 +1,12 @@
-
-
-Redaction Legend 
-     - Redaction Icon
-    - Partial Redaction Icon
-     - Clear Redaction Icon
+## Redaction Legend 
+*     Redaction Icon
+*     Partial Redaction Icon
+*     Clear Redaction Icon
 
 Inventory.data.gov allows agency users to redact certain metadata for their non-public and restricted public datasets. For some metadata fields, it is also possible to mark for partial redaction.
-Instructions on how to use Redaction / Partial Redaction Feature:
+
+## Instructions on how to use Redaction / Partial Redaction Feature:
+
 1)	To redact a particular metadata field value, click the   icon that is placed next to the metadata field label.  
 2)	After the above step, a drop down field will appear below the metadata field, select the corresponding reason for redaction value in the drop down box.
 3)	If a partial redaction of a field is required, after the above two steps are completed, highlight the part of the text that needs to be partially redacted, and then click the icon   to insert the necessary redaction tags in the metadata field.
