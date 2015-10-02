@@ -1,7 +1,7 @@
 ## Redaction Legend 
-![Redaction Icon](https://github.com/GSA/USMetadata/blob/develop/ckanext/usmetadata/public/redacted_icon.png) Redaction Icon
-![Partial Redaction Icon](https://github.com/GSA/USMetadata/blob/develop/ckanext/usmetadata/public/partial_redaction.jpg)Partial Redaction Icon
-![Clear Redaction Icon](https://github.com/GSA/USMetadata/blob/develop/ckanext/usmetadata/public/redaction_clear.png)Clear Redaction Icon
+* ![Redaction Icon](https://github.com/GSA/USMetadata/blob/develop/ckanext/usmetadata/public/redacted_icon.png) Redaction Icon
+* ![Partial Redaction Icon](https://github.com/GSA/USMetadata/blob/develop/ckanext/usmetadata/public/partial_redaction.jpg)Partial Redaction Icon
+* ![Clear Redaction Icon](https://github.com/GSA/USMetadata/blob/develop/ckanext/usmetadata/public/redaction_clear.png)Clear Redaction Icon
 
 
 Inventory.data.gov allows agency users to redact certain metadata for their non-public and restricted public datasets. For some metadata fields, it is also possible to mark for partial redaction.
