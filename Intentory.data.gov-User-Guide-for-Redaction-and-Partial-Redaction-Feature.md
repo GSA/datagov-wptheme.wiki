@@ -16,11 +16,11 @@ Inventory.data.gov allows agency users to redact certain metadata for their non-
 
 4)	If “abc” text is partially redacted in a particular field, the below opening and closing tags will appear in the metadata field after completing step 3. 
 
-### [[REDACTED-EX B4]]abc[[/REDACTED]]
+ [[REDACTED-EX B4]]abc[[/REDACTED]]
 
 5)	If “xyz” text needs to be partially redacted in the same field, follow the same steps in #3 for the “xyz” text, once the action is completed, below tags will appear.  If the reason code for the redaction needs to be changed for this text, the reason code value in the drop down box needs to be changed before performing the “Partial Redaction” action.
 
-### [[REDACTED-EX B5]]xyz[[/REDACTED]]
+ [[REDACTED-EX B5]]xyz[[/REDACTED]]
 
 
 6)	To clear partial redactions that are added on a particular field, click on the   icon that is displayed below the metadata field.   
