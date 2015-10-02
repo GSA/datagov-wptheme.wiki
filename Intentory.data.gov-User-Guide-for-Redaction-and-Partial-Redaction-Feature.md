@@ -1,5 +1,5 @@
 ## Redaction Legend 
-* ![Redaction Icon](https://github.com/GSA/USMetadata/blob/develop/ckanext/usmetadata/public/redacted_icon.pn) Redaction Icon
+* ![Redaction Icon](https://github.com/GSA/USMetadata/blob/develop/ckanext/usmetadata/public/redacted_icon.png) Redaction Icon
 * ![Partial Redaction Icon](https://github.com/GSA/USMetadata/blob/develop/ckanext/usmetadata/public/partial_redaction.jpg)Partial Redaction Icon
 * ![Clear Redaction Icon](https://github.com/GSA/USMetadata/blob/develop/ckanext/usmetadata/public/redaction_clear.png)Clear Redaction Icon
 
