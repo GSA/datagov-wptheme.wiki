@@ -21,7 +21,7 @@ Inventory.data.gov allows agency users to redact certain metadata for their non-
 
  `[[REDACTED-EX B4]]abc[[/REDACTED]]`
 
-5)	If “xyz” text needs to be partially redacted in the same field, follow the same steps in #3 for the “xyz” text, once the action is completed, below tags will appear.  If the reason code for the redaction needs to be changed for this text, the reason code value in the drop down box needs to be changed before performing the “Partial Redaction” action.
+5)	If other text than the original "abc" text, let's call it “xyz” text, needs to be partially redacted in the same field, follow the same steps in #3 for the “xyz” text. Once the action is completed, the below tags will appear.  If the reason code for the redaction needs to be changed for this text, the reason code value in the drop down box needs to be changed before performing the “Partial Redaction” action.
 
 `[[REDACTED-EX B5]]xyz[[/REDACTED]]`
 
