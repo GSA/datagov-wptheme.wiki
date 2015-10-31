@@ -30,4 +30,4 @@ Inventory.data.gov allows agency users to redact certain metadata for their non-
 
 8)	To clear partial redactions that are added on a particular field, click on the ![Clear Redaction Icon] (https://www.data.gov/app/uploads/2015/10/redaction_clear.png) icon that is displayed below the metadata field.  
 
-Once all of the redaction updates have been made on the dataset page, click the "Update Dataset" button. All redactions will be noted on the page with the ![Redaction Icon] (https://www.data.gov/app/uploads/2015/10/redacted_icon.png) icon. Partially redacted text will be displayed on the various page as ~~strikethrough text~~. 
+9)      Once all of the redaction updates have been made on the dataset page, click the "Update Dataset" button. All redactions will be noted on the page with the ![Redaction Icon] (https://www.data.gov/app/uploads/2015/10/redacted_icon.png) icon. Partially redacted text will be displayed on the various page as ~~strikethrough text~~. 
