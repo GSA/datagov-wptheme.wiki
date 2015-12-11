@@ -6,7 +6,9 @@
 * https://github.com/cfpb/ckan
 
 ## DOE
-* where is source code for: https://edx.netl.doe.gov/?
+* [National Geothermal Data Repository](http://search.geothermaldata.org/dataset) Source Code?
+* [National Energy Technology Laboratory (NETL) Data Exchange](https://edx.netl.doe.gov/) Source Code?
+* [National Renewable Energy Laboratory (NREL) Open Energy Information (OpenEI)](https://data.openei.org) Source Code?
 
 ## DOI  
 
