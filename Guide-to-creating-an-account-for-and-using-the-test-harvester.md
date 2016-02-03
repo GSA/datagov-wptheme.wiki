@@ -10,15 +10,11 @@ There are three stages for setting up access to the test harvester - account cre
 
 ### First create an account in the CKAN staging environment
 * Go to [http://uat-catalog-fe-data.reisys.com/user/login](http://uat-catalog-fe-data.reisys.com/user/login)
-* Goto 'Create new Account' tab.
-* Change Type dropdown to 'Publisher'. Fill out the form.
+* Goto 'Create new Account' tab, and complete the registration.
 
 After completing this, you will receive an initial confirmation of your account creation.  
 
-### We then have to approve your account.  
-
-When we do this, you will receive a 2nd email notifying you that your account has been approved.  
-
+ 
 ### We’re close at this stage but still need you to do one more thing.  
 
 Go to [http://uat-catalog-fe-data.reisys.com](http://uat-catalog-fe-data.reisys.com), log in, then send Phil Ashlock an email telling him that you’ve logged in, and he will promote you to an admin.  Unfortunately, this last step can’t take place until you log in for the first time.  
