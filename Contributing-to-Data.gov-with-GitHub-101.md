@@ -18,7 +18,6 @@ Whether you’re a software developer or not, learning the basics to GitHub are 
  * [Git-It](http://jlord.github.io/git-it/) - A terminal based app for learning Git and GitHub.
 
 ## Government on GitHub
- * [Govcode.org](https://www.govcode.org/)
  * [Government on GitHub](https://government.github.com/).
 
 * To read more about contributing to Data.gov, see [Data.gov/Developers/Open-Source](https://www.data.gov/developers/open-source) and our [CONTRIBUTING.md](https://github.com/GSA/data.gov/blob/master/CONTRIBUTING.md) file.* 
