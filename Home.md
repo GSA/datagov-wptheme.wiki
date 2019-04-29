@@ -1,1 +1,1 @@
-Welcome to the data.gov wiki! Hello from HackerOne!
+Welcome to the data.gov wiki!
